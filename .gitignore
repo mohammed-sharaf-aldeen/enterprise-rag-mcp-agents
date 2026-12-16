@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+chroma_db/
+data/tickets.json
+*.py[cod]
+.pytest_cache/

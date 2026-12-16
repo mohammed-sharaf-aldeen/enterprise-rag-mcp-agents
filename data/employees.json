@@ -1,0 +1,5 @@
+[
+  {"employee_id": "E102", "name": "Samir Haddad", "leave_balance_days": 18},
+  {"employee_id": "E103", "name": "Leila Mansour", "leave_balance_days": 11},
+  {"employee_id": "E104", "name": "Omar Khalil", "leave_balance_days": 22}
+]
